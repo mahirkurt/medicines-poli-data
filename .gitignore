@@ -1,0 +1,6 @@
+node_modules/
+npm-debug.log*
+.env
+.env.local
+processed-poli-data.json
+processed-poli-data.json.backup
